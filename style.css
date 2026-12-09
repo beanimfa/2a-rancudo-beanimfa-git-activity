@@ -1,0 +1,33 @@
+body { 
+    background-color:antiquewhite;
+    width: 100%;
+h1{
+    color: burlywood;
+    font-weight: bold;
+}
+
+li { 
+    color: rgb(156, 112, 55);
+    font-size: large;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.artist {
+    width: 120px;
+}
+
+.title {
+    width: 200px;
+}
+
+.genre {
+    width: 100px;
+}
+
+.reason {
+    width: 120px;
+}
